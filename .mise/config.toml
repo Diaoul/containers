@@ -4,7 +4,7 @@ min_version = "2026.11.1"
 experimental = true
 
 [tools]
-"github:immanuwell/dockerfile-roast" = "1.7.0"
+"github:immanuwell/dockerfile-roast" = "1.8.0"
 node = "26.13.1"
 zizmor = "1.33.1"
 
