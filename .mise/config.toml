@@ -5,7 +5,7 @@ experimental = true
 
 [tools]
 "github:immanuwell/dockerfile-roast" = "1.8.0"
-node = "26.14.0"
+node = "26.15.0"
 zizmor = "1.33.1"
 
 [tasks.remote-build]
